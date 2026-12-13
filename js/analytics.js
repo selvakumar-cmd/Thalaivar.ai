@@ -51,25 +51,28 @@ const FULL_DATA = {
     ]
   },
   '2020s': {
-    topLabels: ['Jailer', 'Darbar', 'Vettaiyan', 'Annaatthe'],
-    topData: [600, 250, 240, 150],
+    topLabels: ['Jailer 2', 'Jailer', 'Coolie', 'Darbar', 'Vettaiyan', 'Annaatthe'],
+    topData: [835, 600, 518, 250, 240, 150],
     scatterData: [
+      { x: 7.6, y: 835, title: 'Jailer 2' },
       { x: 9.0, y: 600, title: 'Jailer' },
+      { x: 6.0, y: 518, title: 'Coolie' },
       { x: 6.9, y: 250, title: 'Darbar' },
       { x: 8.5, y: 240, title: 'Vettaiyan' },
       { x: 6.0, y: 150, title: 'Annaatthe' }
     ]
   },
   'all': {
-    topLabels: ['2.0', 'Jailer', 'Enthiran', 'Kabali', 'Sivaji'],
-    topData: [800, 600, 290, 286, 150],
+    topLabels: ['Jailer 2', '2.0', 'Jailer', 'Coolie', 'Enthiran'],
+    topData: [835, 800, 600, 518, 290],
     scatterData: [
       { x: 9.6, y: 40, title: 'Baasha' },
       { x: 9.3, y: 45, title: 'Padayappa' },
       { x: 8.9, y: 150, title: 'Sivaji' },
       { x: 9.1, y: 290, title: 'Enthiran' },
       { x: 9.0, y: 600, title: 'Jailer' },
-      { x: 8.3, y: 286, title: 'Kabali' }
+      { x: 6.0, y: 518, title: 'Coolie' },
+      { x: 7.6, y: 835, title: 'Jailer 2' }
     ]
   }
 };
@@ -85,7 +88,7 @@ function initCharts() {
         labels: ['1970s', '1980s', '1990s', '2000s', '2010s', '2020s'],
         datasets: [{
           label: 'Est. Box Office (₹ Crores)',
-          data: [15, 80, 350, 800, 2500, 2000],
+          data: [15, 80, 350, 800, 2500, 2650],
           borderColor: '#FFB800',
           backgroundColor: 'rgba(255,184,0,0.15)',
           borderWidth: 3, tension: 0.4, fill: true,
@@ -192,11 +195,11 @@ function initCharts() {
         labels: [
           'Apoorva Raagangal','Mullum Malarum','Billa','Thillu Mullu',
           'Thalapathi','Baasha','Padayappa','Chandramukhi','Sivaji',
-          'Enthiran','Kabali','Petta','Jailer','Vettaiyan'
+          'Enthiran','Kabali','Petta','Jailer','Vettaiyan','Coolie','Jailer 2'
         ],
         datasets: [{
           label: 'IMDb Rating',
-          data: [8.5, 9.1, 8.9, 9.3, 9.4, 9.6, 9.3, 8.7, 8.9, 9.1, 8.3, 8.9, 9.0, 8.5],
+          data: [8.5, 9.1, 8.9, 9.3, 9.4, 9.6, 9.3, 8.7, 8.9, 9.1, 8.3, 8.9, 9.0, 8.5, 6.0, 7.6],
           borderColor: '#00E5FF',
           backgroundColor: 'rgba(0,229,255,0.1)',
           borderWidth: 2.5, tension: 0.4, fill: true,
@@ -209,7 +212,7 @@ function initCharts() {
         animation: { duration: 2200, easing: 'easeOutSine' },
         plugins: { legend: { display: false }, tooltip: TOOLTIP_STYLE },
         scales: {
-          y: { grid: GRID, min: 6, max: 10 },
+          y: { grid: GRID, min: 5.5, max: 10 },
           x: { grid: GRID, ticks: { maxRotation: 45, font: { size: 10 } } }
         }
       }
@@ -262,7 +265,7 @@ function initCharts() {
         labels: ['1970s', '1980s', '1990s', '2000s', '2010s', '2020s'],
         datasets: [{
           label: 'Films Released',
-          data: [6, 7, 8, 3, 6, 6],
+          data: [6, 7, 8, 3, 6, 7],
           backgroundColor: 'rgba(255,184,0,0.3)',
           borderColor: '#FFB800',
           borderWidth: 2,

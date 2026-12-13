@@ -53,8 +53,10 @@ const MOCK_MOVIES = [
   { id: 33, title: 'Jailer', year: 2023, rating: 9.0, era: '2020s', genre: 'Action', color: '#111', emoji: '⛓️', director: 'Nelson Dilipkumar', runtime: '168 mins' },
   { id: 34, title: 'Lal Salaam', year: 2024, rating: 6.5, era: '2020s', genre: 'Drama', color: '#220000', emoji: '🏏', director: 'Aishwarya Rajinikanth', runtime: '152 mins' },
   { id: 35, title: 'Vettaiyan', year: 2024, rating: 8.5, era: '2020s', genre: 'Action', color: '#001122', emoji: '🎯', director: 'T. J. Gnanavel', runtime: '160 mins' },
-  { id: 36, title: 'Coolie', year: 2025, rating: 'TBA', era: '2020s', genre: 'Action', color: '#332200', emoji: '⛓️', director: 'Lokesh Kanagaraj', runtime: 'TBA' },
-  { id: 37, title: 'Thalaivar 172', year: 2026, rating: 'TBA', era: '2020s', genre: 'Action', color: '#111', emoji: '❓', director: 'TBA', runtime: 'TBA' }
+  { id: 36, title: 'Coolie', year: 2025, rating: 6.0, era: '2020s', genre: 'Action', color: '#332200', emoji: '⛓️', director: 'Lokesh Kanagaraj', runtime: '170 mins', description: 'Released Aug 14, 2025. Superstar Rajinikanth plays Deva in Lokesh Kanagaraj\'s high-octane action thriller featuring Nagarjuna, Sathyaraj, Upendra, and Soubin Shahir. Grossed ₹518+ Cr worldwide.' },
+  { id: 37, title: 'Jailer 2', year: 2026, rating: 7.6, era: '2020s', genre: 'Action', color: '#220000', emoji: '🐅', director: 'Nelson Dilipkumar', runtime: '165 mins', description: 'Released Oct 15, 2026. "Tiger" Muthuvel Pandian returns in this mega pan-Indian sequel alongside S. J. Suryah, Vidya Balan, Mohanlal, and Shiva Rajkumar. Grossed ₹835+ Cr worldwide — Rajinikanth\'s highest-grossing film!' },
+  { id: 38, title: 'Dharman (Thalaivar 173)', year: 2027, era: '2020s', rating: 'TBA', genre: 'Action', color: '#1a1100', emoji: '⚖️', director: 'Ashwath Marimuthu', runtime: 'TBA', description: 'Upcoming 2027 theatrical release produced by Kamal Haasan\'s Raaj Kamal Films International (RKFI) with music by Anirudh Ravichander.' },
+  { id: 39, title: 'Thalaivar 174', year: 'Upcoming', rating: 'TBA', era: '2020s', genre: 'Action', color: '#001122', emoji: '👑', director: 'Nelson Dilipkumar', runtime: 'TBA', description: 'Historic reunion of Superstar Rajinikanth and Ulaganayagan Kamal Haasan after 46 years, directed by Nelson Dilipkumar with music by Anirudh Ravichander.' }
 ];
 
 async function loadMovies() {
@@ -136,6 +138,10 @@ function openModal(id) {
   document.getElementById('modalRuntime').textContent = movie.runtime;
   document.getElementById('modalYear').textContent = movie.year;
   document.getElementById('modalGenre').textContent = movie.genre;
+  const descEl = document.getElementById('modalDesc');
+  if (descEl) {
+    descEl.textContent = movie.description || '"A legendary performance by Superstar Rajinikanth that broke box office records and defined an era of Tamil cinema."';
+  }
   
   const modal = document.getElementById('movieModal');
   if (modal) modal.classList.add('active');

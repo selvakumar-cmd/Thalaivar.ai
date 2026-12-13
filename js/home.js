@@ -12,6 +12,8 @@ const FEATURED_MOVIES = [
   { id: 6,  title: 'Kabali',     year: 2016, rating: 8.3, genre: 'Drama',  emoji: '👓', color: '#2e2a1a' },
   { id: 7,  title: 'Petta',      year: 2019, rating: 8.9, genre: 'Action', emoji: '🧢', color: '#1a1a2e' },
   { id: 8,  title: 'Jailer',     year: 2023, rating: 9.0, genre: 'Action', emoji: '⛓️', color: '#2e1a2a' },
+  { id: 9,  title: 'Coolie',     year: 2025, rating: 6.0, genre: 'Action', emoji: '🔥', color: '#332200' },
+  { id: 10, title: 'Jailer 2',   year: 2026, rating: 7.6, genre: 'Action', emoji: '🐅', color: '#220000' },
 ];
 
 function renderFeaturedMovies(movies) {
